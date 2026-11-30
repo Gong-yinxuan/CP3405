@@ -1,0 +1,31 @@
+{
+  "weekly_regime": "Mixed-to-neutral expected market regime: local technicals show a tentative late-November rebound with SPX above its 8-EMA but below its 21-EMA, while NDX and IWM remain mixed. Sector leadership was narrow and selective, with XLB, XLC, and XLV leading while XLK, XLE, and XLU lagged. December seasonality and midterm-cycle flags add conflict, and independent live research did not override the local tape but highlighted potential missed macro catalysts from incomplete Fed and BLS coverage.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "-0.3% to +0.7%",
+  "ndx_pct_estimate": "0.0% to +0.9%",
+  "iwm_pct_estimate": "0.5% to 1.5%",
+  "top_supporting_reason": "The late-November equity rebound, combined with SPX holding above its 8-EMA near 7253.25, provided a short-term technical floor, though the below-21-EMA structure capped the upside.",
+  "top_contradiction_cited": "December midterm-year seasonality showed negative average monthly S&P 500 return at -0.72% and a December rank of 9, conflicting with resilient risk appetite and strong Russell 2000 monthly seasonality.",
+  "invalidation_condition": "SPX daily close below 6882.66, or NDX daily close below 24910.48, or IWM daily close below 256.32.",
+  "tone_caveat_language": "Neutral tactical stance; position sizing should be scaled for the December 18 options expiry and possible Fed speaker fallout.",
+  "consensus_bias": "MIXED",
+  "consensus_read_summary": "The three retrospective legs agree on mixed or neutral momentum but diverge on seasonality context. Technicals show SPX above 8-EMA yet below 21-EMA, while NDX and IWM are similarly mixed. Almanac data shows December weakness for the S&P 500 in midterm years but strength for the Russell 2000. Independent live research did not override the local data, but it surfaced incomplete BLS feeds and limited Fed coverage, leaving key macro events unresolved.",
+  "point_of_maximum_divergence": "Whether the narrow late-November leadership in XLB, XLC, and XLV can broaden into broad indices or whether the S&P 500 midterm-December weakness caps the rebound.",
+  "key_supporting_factors": [
+    "SPX weekly change of +1.7%, price above 8-EMA at 7253.25 but below 21-EMA at 7383.96, with 20-day support at 6882.66.",
+    "Independent live research did not override local data but identified missing high-importance macro and Fed events due to BLS feed errors and limited Fed speaker coverage."
+  ],
+  "main_contradiction_risk": "Midterm-year December seasonality negative bias versus resilient risk appetite and Russell 2000 outperformance, amplified by potential ETF flows and options positioning into the December 18 expiry.",
+  "invalidation_summary": "The consensus view invalidates if SPX closes below 6882.66 or if NDX and IWM fail to reclaim key support levels, while confirmation would require SPX reclaiming the 21-EMA at 7383.96.",
+  "pipeline_omissions_discovered": [
+    "BLS CPI, PPI, employment situation, import/export price, and real earnings feeds returned 403 Forbidden, and the BLS calendar ICS fallback also failed.",
+    "No major economic data releases were captured for the week commencing 2026-11-30, leaving CPI, PCE, and related high-importance releases potentially missed.",
+    "Only one Fed speaker was captured, Bowman, with a neutral_or_unclear keyword hint, so unscheduled central bank messaging may be incomplete.",
+    "No flash PMI, global inventory revision, or geopolitical volatility vector was independently verified for the upcoming tracking week."
+  ],
+  "r7_human_score_question": "Should the human team treat the current mixed technical tape and conflicting seasonality signals as a tactical neutral, or wait for the missing BLS inflation data and Fed speaker fallout before committing risk?",
+  "r6_slide_bullet_1": "Mixed tape: SPX rebound stalls below 21-EMA; NDX and IWM remain neutral, watch 6882.66 support.",
+  "r6_slide_bullet_2": "Seasonality conflict: S&P 500 December midterm weakness versus Russell 2000 December strength; sector leadership narrow.",
+  "r6_slide_bullet_3": "Macro gap: BLS data failures and limited Fed coverage leave CPI, PCE, and Fed events as key missing drivers.",
+  "_fallback_warning": "DeepSeek connection dropped. Swapped automatically with openrouter/free."
+}

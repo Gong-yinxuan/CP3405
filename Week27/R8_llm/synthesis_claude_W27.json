@@ -1,0 +1,34 @@
+{
+  "weekly_regime": "Consolidation with a defensive bias amid mixed technicals (price above 8-EMA but below 21-EMA across SPX, NDX, IWM), historically weak midterm-year December seasonality, and a critical upcoming inflation data vacuum. Sector rotation is broadening into Materials, Healthcare, and Communication Services while Technology lags, suggesting selective participation rather than broad-based momentum.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "-1.0% to +1.0%",
+  "ndx_pct_estimate": "-1.5% to +0.5%",
+  "iwm_pct_estimate": "-0.5% to +1.5%",
+  "top_supporting_reason": "Broadening sector participation with Materials (+5.5%), Communication Services (+4.6%), and Healthcare (+3.8%) leading weekly gains, indicating cyclical and defensive rotation beneath the index surface.",
+  "top_contradiction_cited": "Midterm-year December seasonality shows average declines of -0.7% (SPX), -1.0% (NDX), -0.2% (IWM) combined with a complete absence of high-impact inflation data (CPI/PPI) in the pipeline for the forecast week.",
+  "invalidation_condition": "SPX daily close below 6,882 (20-day low) or sustained break above 7,715 (20-day high); NDX close below 24,910 or above 28,830; IWM close below 256.32 or above 286.17.",
+  "tone_caveat_language": "Cautious neutrality with a defensive overlay; reduce leverage until November CPI/PPI prints clarify the disinflation trajectory and Fed policy outlook.",
+  "consensus_bias": "MIXED",
+  "consensus_read_summary": "Technical indicators show indices consolidating below their 21-day EMAs but holding above 8-day EMAs, reflecting short-term resilience amid medium-term uncertainty. Seasonality data reveals a consistent midterm-year December drag across all major indices. Sector breadth is improving with cyclicals and defensives outperforming Technology. However, the economic calendar pipeline captured zero high-impact releases for the forecast week due to BLS feed failures, missing the pivotal November CPI (est. Dec 10) and PPI (est. Dec 11) releases that will likely dictate the next directional move.",
+  "point_of_maximum_divergence": "Whether the November CPI/PPI data will confirm the disinflation trend (supporting a Santa Claus rally) or reveal sticky services inflation (triggering a hawkish Fed repricing and seasonal selloff).",
+  "key_supporting_factors": [
+    "Sector rotation into Materials, Healthcare, and Communication Services signals broadening participation",
+    "Indices holding above 8-day EMAs with IWM showing relative strength (+3.6% weekly)"
+  ],
+  "main_contradiction_risk": "Negative midterm-year December seasonality combined with missing high-impact inflation data releases (CPI/PPI) that could reignite rate-hike fears and overwhelm technical support levels.",
+  "invalidation_summary": "SPX close below 6,882 (20-day low) or sustained break above 7,715 (20-day high) would invalidate the consolidation thesis and signal directional breakdown or breakout respectively.",
+  "pipeline_omissions_discovered": [
+    "November CPI release (estimated December 10, 2026) \u2013 primary inflation gauge for Fed policy",
+    "November PPI release (estimated December 11, 2026) \u2013 pipeline price pressures",
+    "Weekly Initial Jobless Claims (every Thursday) \u2013 labor market health",
+    "ISM Services PMI (early December) \u2013 services sector momentum",
+    "Multiple Fed speaker engagements (scheduled but not captured)",
+    "ECB Monetary Policy Decision (December 10, 2026) \u2013 global rate differential impact",
+    "Global Flash Manufacturing/Services PMIs (early December) \u2013 global growth pulse"
+  ],
+  "r7_human_score_question": "How should the team weight the historically weak midterm-year December seasonality (-0.7% SPX avg) against the current technical consolidation and broadening sector participation ahead of pivotal November CPI/PPI data that the pipeline completely missed?",
+  "r6_slide_bullet_1": "Mixed technicals: SPX/NDX/IWM above 8-EMA but below 21-EMA \u2013 consolidation pattern; SPX 7,297, NDX 26,726, IWM 274 with key support at 6,882/24,910/256 and resistance at 7,715/28,830/286.",
+  "r6_slide_bullet_2": "Seasonality headwind: Midterm-year December averages -0.7% (SPX), -1.0% (NDX), -0.2% (IWM); sector rotation favors Materials (+5.5%), Comm Services (+4.6%), Healthcare (+3.8%) while Tech lags (-0.3%).",
+  "r6_slide_bullet_3": "Critical data vacuum: Pipeline missed Nov CPI (Dec 10), PPI (Dec 11), Jobless Claims, Fed speeches, ECB decision \u2013 these omitted catalysts will likely dictate next directional move; maintain defensive positioning until inflation clarity.",
+  "_fallback_warning": "Claude connection dropped. Swapped automatically with openrouter/free."
+}

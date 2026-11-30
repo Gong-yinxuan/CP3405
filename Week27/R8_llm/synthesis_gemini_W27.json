@@ -1,0 +1,36 @@
+{
+  "weekly_regime": "Mixed/Neutral regime with downward seasonal bias; SPX and NDX hold above 8-day EMAs but remain below 21-day EMAs, while IWM leads relative strength. Midterm-year December seasonality is historically negative across all indices, and the BLS data blackout (403 Forbidden errors) removes key inflation and employment confirmation, leaving the week vulnerable to headline-driven rotation rather than trend continuation.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "-1.0% to +0.5%",
+  "ndx_pct_estimate": "-1.5% to 0.0%",
+  "iwm_pct_estimate": "-0.5% to +1.0%",
+  "top_supporting_reason": "IWM relative strength (+3.62% weekly, price above both 8EMA and 21EMA) combined with leadership rotating into Materials, Healthcare, and Communication Services suggests capital is rotating out of extended large-cap tech into cyclicals and small-caps ahead of December options expiry.",
+  "top_contradiction_cited": "Midterm-year December seasonality shows negative average returns for S&P 500 (-0.72%), DJIA (-1.08%), and Nasdaq (-0.98%), directly contradicting the near-term technical bounce above 8-day EMAs.",
+  "invalidation_condition": "SPX closes below 6882.66 (20-day low/support candidate) or NDX breaks below 24910.48, confirming breakdown below key support and invalidating the neutral-to-bullish EMA alignment.",
+  "tone_caveat_language": "Exposure should remain balanced with selective small-cap and value tilt; avoid aggressive large-cap tech exposure until BLS inflation/employment data flows resume and December seasonal weakness is confirmed or negated by price action.",
+  "consensus_bias": "MIXED",
+  "consensus_read_summary": "Local technicals show a mixed/neutral setup with SPX and NDX above 8EMA but below 21EMA, while IWM leads with clean EMA alignment. Seasonality for midterm-year December is historically weak across all indices, and the BLS 403 Forbidden errors mean CPI, PPI, and employment data are missing from the pipeline, creating an information gap that makes conviction low outside of observed sector rotation into Materials and Healthcare.",
+  "point_of_maximum_divergence": "Whether the observed rotation into Materials, Healthcare, and small-caps (IWM) can offset historically weak midterm-year December seasonality and the absence of confirmed inflation/employment data, or whether the seasonal headwind and data blackout trigger a broader pullback into options expiry.",
+  "key_supporting_factors": [
+    "IWM +3.62% weekly gain with price above both 8EMA and 21EMA",
+    "BLS CPI, PPI, and Employment Situation feeds returned 403 Forbidden, removing critical macro confirmation for the week"
+  ],
+  "main_contradiction_risk": "Negative midterm-year December seasonality (S&P 500 avg -0.72%, Nasdaq avg -0.98%) opposing the near-term technical bounce and small-cap relative strength.",
+  "invalidation_summary": "A weekly close below SPX 6882.66 support or NDX 24910.48 support breaks the current EMA structure and confirms the seasonal downside bias.",
+  "pipeline_omissions_discovered": [
+    "BLS CPI release (403 Forbidden)",
+    "BLS PPI release (403 Forbidden)",
+    "BLS Employment Situation report (403 Forbidden)",
+    "BLS Import/Export Prices (403 Forbidden)",
+    "BLS Real Earnings (403 Forbidden)",
+    "Flash PMI data for December not captured",
+    "Additional Fed speakers beyond Bowman not listed",
+    "Treasury refunding/auction schedule missing",
+    "Geopolitical or OPEC+ developments not monitored by local collectors"
+  ],
+  "r7_human_score_question": "Given that BLS macro data is completely missing due to 403 errors and midterm-year December seasonality is historically negative, should the human team overweight IWM's technical relative strength or underweight all indices until CPI/employment data is independently verified?",
+  "r6_slide_bullet_1": "Technicals are mixed: SPX and NDX hold above 8EMA but remain below 21EMA, while IWM leads with clean bullish alignment and +3.62% weekly gain.",
+  "r6_slide_bullet_2": "Seasonality is a headwind: midterm-year December averages are negative for S&P 500 (-0.72%), Nasdaq (-0.98%), and Russell (-0.16%), capping upside conviction.",
+  "r6_slide_bullet_3": "Macro data blackout: BLS CPI, PPI, and Employment feeds returned 403 errors, leaving the week without official inflation or labor confirmation ahead of December options expiry.",
+  "_fallback_warning": "Gemini connection dropped. Swapped automatically with openrouter/free."
+}
