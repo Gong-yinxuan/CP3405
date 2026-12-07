@@ -1,0 +1,40 @@
+{
+  "weekly_regime": "The market is expected to be defensive-to-neutral: SPX and NDX are below their 8/21 EMA alignment while IWM is above, and the calendar flags a midterm-year December with weak index seasonality plus an options expiry week, though sector rotation favors industrials, energy, and utilities.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "-0.8% to -0.2%",
+  "ndx_pct_estimate": "-0.4% to +0.4%",
+  "iwm_pct_estimate": "+0.3% to +1.1%",
+  "top_supporting_reason": "The primary trigger is the bearish EMA alignment on SPX and NDX combined with midterm-year December seasonality and an options expiry week, while IWM remains the only constructive relative-strength vehicle.",
+  "top_contradiction_cited": "The primary scheduled risk is the December 18 options expiry week, which can trigger short-term volatility and overwhelm the weak seasonality backdrop.",
+  "invalidation_condition": "SPX closing above 7652.76 (recent 20d high/resistance candidate) would invalidate the bearish bias.",
+  "tone_caveat_language": "Targets are biased defensive and neutral; IWM is the only constructive instrument, but options expiry and missing macro data add uncertainty.",
+  "consensus_bias": "MIXED",
+  "consensus_read_summary": "The pipeline shows SPX and NDX below EMA alignment while IWM is above, and the calendar flags a midterm-year December with weak index seasonality plus an options expiry week. Independent live checks found BLS feeds blocked and no captured CPI, PPI, or employment releases, so macro surprises remain a key uncertainty. Sector data highlight industrials, energy, and utilities leadership and financials, staples, and consumer discretionary weakness.",
+  "point_of_maximum_divergence": "Whether the options expiry week and missing macro data cause a defensive selloff in SPX and NDX or a rotation into defensive sectors.",
+  "key_supporting_factors": [
+    "SPX and NDX price below EMA8 and EMA21, with distance from EMAs negative",
+    "IWM price above EMA8 and EMA21, with distance from EMAs positive",
+    "Midterm year flag and December seasonality are active for index instruments",
+    "Options expiry week flag is active with options expiry date 2026-12-18",
+    "BLS macro data feeds returned 403 and CPI, PPI, real earnings, and employment situation releases are missing"
+  ],
+  "main_contradiction_risk": "The top structural risk is a December 18 options expiry induced volatility combined with the absence of scheduled macro releases, which could overwhelm weak seasonality and lead to index-level downside despite IWM's relative strength.",
+  "invalidation_summary": "SPX closing above 7652.76 (recent 20d high/resistance candidate) breaks the bearish bias.",
+  "pipeline_omissions_discovered": [
+    "CPI release",
+    "PPI release",
+    "Import/Export Price Index release",
+    "Real Earnings release",
+    "Employment Situation release",
+    "BLS calendar ICS",
+    "Fed speaker schedule",
+    "Flash PMI data",
+    "Unscheduled central bank updates",
+    "Global inventory revisions"
+  ],
+  "r7_human_score_question": "How should the team weigh the bearish EMA alignment on SPX and NDX against IWM's bullish relative strength when the December options expiry week and missing BLS macro releases create conflicting signals?",
+  "r6_slide_bullet_1": "SPX and NDX are below their 8/21 EMA alignment, while IWM is above; expect a defensive tilt with downside risk for SPX and NDX and outperformance potential for IWM.",
+  "r6_slide_bullet_2": "The calendar highlights a midterm-year December with weak index seasonality and an options expiry week around Dec 18, so volatility and rotation into industrials, energy, and utilities are key themes.",
+  "r6_slide_bullet_3": "Independent live audit found BLS macro feeds blocked and no CPI, PPI, or employment releases captured, leaving macro surprises as the largest unpriced calendar risk.",
+  "_fallback_warning": "DeepSeek connection dropped. Swapped automatically with openrouter/free."
+}

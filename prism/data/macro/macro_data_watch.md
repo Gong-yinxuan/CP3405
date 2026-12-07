@@ -1,15 +1,11 @@
 # R4 Macro Agent — Fed + Data Watch
 
-**Week commencing:** 2026-11-30
-**Week ending:** 2026-12-06
+**Week commencing:** 2026-12-07
+**Week ending:** 2026-12-13
 
 ## Fed Speakers
 
-- **Speaker hint:** Bowman
-  - Title: Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas
-  - Published: 2026-11-25T12:25:00+00:00
-  - Tone hint: neutral_or_unclear_keyword_hint
-  - Source: https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm
+- No recent Fed speeches found in the collector window.
 
 ## CPI / Inflation-Related Releases
 

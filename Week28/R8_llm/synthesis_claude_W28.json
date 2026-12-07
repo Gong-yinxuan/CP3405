@@ -1,0 +1,37 @@
+{
+  "weekly_regime": "Mixed-to-bearish tilt for SPX/NDX with defensive rotation, IWM relatively resilient; options expiry and midterm-year caution cap upside, while sector leadership in industrials/energy/utilities and December seasonality provide some support; no major macro data due BLS outage leaves catalysts event-driven.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "Range-bound: -0.5% to +0.5%",
+  "ndx_pct_estimate": "Range-bound: -0.5% to +0.5%",
+  "iwm_pct_estimate": "Positive bias: 0.0% to +1.0%",
+  "top_supporting_reason": "IWM's bullish EMA alignment and leading sector strength in industrials/energy/utilities provide relative support, while SPX/NDX bearish EMA alignment and options-expiry pressure cap the upside.",
+  "top_contradiction_cited": "Options expiry on 2026-12-18 and the midterm-year flag with weak December seasonality for S&P/Dow.",
+  "invalidation_condition": "SPX close below 6882.66",
+  "tone_caveat_language": "Expect choppy, event-driven trading with defensive rotation and limited conviction; align exposure with risk-on sectors and short options-expiry volatility.",
+  "consensus_bias": "MIXED",
+  "consensus_read_summary": "The pipeline data cluster around a mixed regime: SPX and NDX are below their 8/21 EMA bands, while IWM is above and sector leadership favors XLI, XLE, and XLU. Independent live research confirms the BLS macro feeds are inaccessible, so no CPI/PPI/employment catalysts are available, and the calendar shows options expiry on Dec 18 plus a midterm-year flag that historically pressures December for large-cap indices. The base case is low-to-moderate upside for IWM and range-bound volatility for SPX/NDX, with downside risk if support breaks.",
+  "point_of_maximum_divergence": "Whether the bullish IWM/leading-sector rotation can overcome the bearish SPX/NDX EMA alignment and options-expiry pressure.",
+  "key_supporting_factors": [
+    "IWM is above its 8 and 21 EMA, indicating a bullish technical regime",
+    "Sector ranking shows XLI, XLE, and XLU leading weekly performance",
+    "Options expiry on 2026-12-18 creates event-driven volatility",
+    "BLS macro feeds failed (CPI/PPI/employment) so no live macro catalyst is available"
+  ],
+  "main_contradiction_risk": "Options expiry and midterm-year December weakness could trigger profit-taking against the bullish IWM/leading sector rotation.",
+  "invalidation_summary": "SPX close below 6882.66 would break the base.",
+  "pipeline_omissions_discovered": [
+    "BLS CPI release feed (403 Forbidden)",
+    "BLS PPI release feed (403 Forbidden)",
+    "BLS Import/Export Prices feed (403 Forbidden)",
+    "BLS Real Earnings feed (403 Forbidden)",
+    "BLS Employment Situation feed (403 Forbidden)",
+    "BLS calendar ICS (403 Forbidden)",
+    "No scheduled Fed speakers in the tracking week",
+    "No major data releases captured in the pipeline calendar"
+  ],
+  "r7_human_score_question": "Given the bearish SPX/NDX versus bullish IWM and leading sectors, should the team weight the options-expiry/midterm-year December weakness or the IWM/leading-sector rotation more heavily for the Dec 14-18 window?",
+  "r6_slide_bullet_1": "SPX and NDX remain below their 8/21 EMA bands, while IWM is above; expect a mixed regime with defensive pressure on SPX/NDX and relative strength in IWM and leading sectors.",
+  "r6_slide_bullet_2": "Options expiry on Dec 18 and the midterm-year December flag create event-driven volatility; BLS macro feeds are unavailable, so CPI/PPI/employment data cannot confirm the trend.",
+  "r6_slide_bullet_3": "Sector rotation toward industrials/energy/utilities supports a risk-on tilt for IWM, but downside risk remains if SPX closes below 6882.66.",
+  "_fallback_warning": "Claude connection dropped. Swapped automatically with openrouter/free."
+}
