@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "SPX": {
-    "close": 7297.07,
-    "weekly_change_pct": -0.0
+    "close": 7066.17,
+    "weekly_change_pct": -3.2
   },
   "NDX": {
-    "close": 26895.39,
-    "weekly_change_pct": 0.6
+    "close": 26312.85,
+    "weekly_change_pct": -2.2
   },
   "IWM": {
-    "close": 275.8,
-    "weekly_change_pct": 0.7
+    "close": 263.25,
+    "weekly_change_pct": -4.6
   },
   "GOLD": {
-    "close": 3820.1,
-    "weekly_change_pct": 5.0
+    "close": 3743.7,
+    "weekly_change_pct": -1.0
   },
   "WTI": {
-    "close": 83.07,
-    "weekly_change_pct": -0.0
+    "close": 77.2,
+    "weekly_change_pct": -7.2
   },
   "US10Y": {
-    "close": 0.5,
-    "weekly_change_pct": 2.0
+    "close": 0.49,
+    "weekly_change_pct": -2.0
   },
   "TLT": {
-    "close": 80.51,
-    "weekly_change_pct": -0.9
-  },
-  "VIX": {
-    "close": 21.67,
-    "weekly_change_pct": -9.0
-  },
-  "BTC": {
-    "close": 43838.67,
-    "weekly_change_pct": -26.9
-  },
-  "XLK": {
-    "close": 160.81,
-    "weekly_change_pct": 0.4
-  },
-  "XLF": {
-    "close": 56.45,
-    "weekly_change_pct": -1.2
-  },
-  "XLV": {
-    "close": 185.38,
-    "weekly_change_pct": 0.6
-  },
-  "XLE": {
-    "close": 62.91,
-    "weekly_change_pct": 2.0
-  },
-  "XLY": {
-    "close": 119.95,
-    "weekly_change_pct": -0.0
-  },
-  "XLP": {
-    "close": 92.62,
-    "weekly_change_pct": -0.1
-  },
-  "XLI": {
-    "close": 170.65,
-    "weekly_change_pct": 3.1
-  },
-  "XLU": {
-    "close": 44.41,
+    "close": 81.78,
     "weekly_change_pct": 1.6
   },
+  "VIX": {
+    "close": 23.25,
+    "weekly_change_pct": 7.3
+  },
+  "BTC": {
+    "close": 47675.29,
+    "weekly_change_pct": 0.6
+  },
+  "XLK": {
+    "close": 156.07,
+    "weekly_change_pct": -2.9
+  },
+  "XLF": {
+    "close": 54.31,
+    "weekly_change_pct": -3.8
+  },
+  "XLV": {
+    "close": 179.46,
+    "weekly_change_pct": -3.2
+  },
+  "XLE": {
+    "close": 58.82,
+    "weekly_change_pct": -6.5
+  },
+  "XLY": {
+    "close": 115.27,
+    "weekly_change_pct": -3.9
+  },
+  "XLP": {
+    "close": 89.28,
+    "weekly_change_pct": -3.6
+  },
+  "XLI": {
+    "close": 163.53,
+    "weekly_change_pct": -4.2
+  },
+  "XLU": {
+    "close": 41.81,
+    "weekly_change_pct": -5.9
+  },
   "XLB": {
-    "close": 52.59,
-    "weekly_change_pct": 0.8
+    "close": 49.86,
+    "weekly_change_pct": -5.2
   },
   "XLRE": {
-    "close": 44.36,
-    "weekly_change_pct": 0.5
+    "close": 43.57,
+    "weekly_change_pct": -1.8
   },
   "XLC": {
-    "close": 108.03,
-    "weekly_change_pct": 0.5
+    "close": 110.98,
+    "weekly_change_pct": 2.7
   }
 }
