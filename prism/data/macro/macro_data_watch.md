@@ -1,11 +1,15 @@
 # R4 Macro Agent — Fed + Data Watch
 
-**Week commencing:** 2026-12-07
-**Week ending:** 2026-12-13
+**Week commencing:** 2026-12-14
+**Week ending:** 2026-12-20
 
 ## Fed Speakers
 
-- No recent Fed speeches found in the collector window.
+- **Speaker hint:** Cook
+  - Title: Cook, Continuous Improvement in Financial Stability Analysis
+  - Published: 2026-12-11T19:15:00+00:00
+  - Tone hint: neutral_or_unclear_keyword_hint
+  - Source: https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm
 
 ## CPI / Inflation-Related Releases
 

@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-07T06:37:47Z",
+    "generated_at": "2026-12-14T12:47:36Z",
     "collector": "Macro Collector",
     "agent_input_for": "Macro Agent",
     "data_source": {
@@ -14,11 +14,11 @@
             "yahoo_ticker": "^TNX",
             "name": "US 10-Year Treasury Yield",
             "category": "yield",
-            "latest_trading_date": "2026-12-04",
-            "close": 0.5022,
-            "weekly_change_pct": 1.74,
-            "change_5d": 0.0086,
-            "direction_5d": "Up",
+            "latest_trading_date": "2026-12-11",
+            "close": 0.4883,
+            "weekly_change_pct": -2.77,
+            "change_5d": -0.0139,
+            "direction_5d": "Down",
             "history_file": "macro/history/US_10Y_YIELD.json"
         },
         "US_30Y_YIELD": {
@@ -26,11 +26,11 @@
             "yahoo_ticker": "^TYX",
             "name": "US 30-Year Treasury Yield",
             "category": "yield",
-            "latest_trading_date": "2026-12-04",
-            "close": 0.5378,
-            "weekly_change_pct": 1.0,
-            "change_5d": 0.0053,
-            "direction_5d": "Up",
+            "latest_trading_date": "2026-12-11",
+            "close": 0.5267,
+            "weekly_change_pct": -2.06,
+            "change_5d": -0.0111,
+            "direction_5d": "Down",
             "history_file": "macro/history/US_30Y_YIELD.json"
         },
         "WTI": {
@@ -38,11 +38,11 @@
             "yahoo_ticker": "CL=F",
             "name": "Crude Oil WTI Futures",
             "category": "commodity",
-            "latest_trading_date": "2026-12-07",
-            "close": 84.21,
-            "weekly_change_pct": 2.2,
-            "change_5d": 1.81,
-            "direction_5d": "Up",
+            "latest_trading_date": "2026-12-14",
+            "close": 78.01,
+            "weekly_change_pct": -4.39,
+            "change_5d": -3.58,
+            "direction_5d": "Down",
             "history_file": "macro/history/WTI.json"
         },
         "GOLD": {
@@ -50,11 +50,11 @@
             "yahoo_ticker": "GC=F",
             "name": "Gold Futures",
             "category": "commodity",
-            "latest_trading_date": "2026-12-07",
-            "close": 3793.3999,
-            "weekly_change_pct": 3.48,
-            "change_5d": 127.5999,
-            "direction_5d": "Up",
+            "latest_trading_date": "2026-12-14",
+            "close": 3728.8999,
+            "weekly_change_pct": -1.48,
+            "change_5d": -55.9001,
+            "direction_5d": "Down",
             "history_file": "macro/history/GOLD.json"
         },
         "DXY": {
@@ -62,10 +62,10 @@
             "yahoo_ticker": "DX-Y.NYB",
             "name": "US Dollar Index",
             "category": "currency_index",
-            "latest_trading_date": "2026-12-07",
-            "close": 104.936,
-            "weekly_change_pct": 0.52,
-            "change_5d": 0.546,
+            "latest_trading_date": "2026-12-14",
+            "close": 105.778,
+            "weekly_change_pct": 1.09,
+            "change_5d": 1.138,
             "direction_5d": "Up",
             "history_file": "macro/history/DXY.json"
         },
@@ -74,11 +74,11 @@
             "yahoo_ticker": "^VIX",
             "name": "CBOE Volatility Index",
             "category": "volatility",
-            "latest_trading_date": "2026-12-04",
-            "close": 21.67,
-            "weekly_change_pct": -8.99,
-            "change_5d": -2.14,
-            "direction_5d": "Down",
+            "latest_trading_date": "2026-12-14",
+            "close": 23.68,
+            "weekly_change_pct": 1.81,
+            "change_5d": 0.42,
+            "direction_5d": "Up",
             "history_file": "macro/history/VIX.json"
         },
         "BTC": {
@@ -86,19 +86,29 @@
             "yahoo_ticker": "BTC-USD",
             "name": "Bitcoin USD",
             "category": "crypto",
-            "latest_trading_date": "2026-12-07",
-            "close": 48073.2812,
-            "weekly_change_pct": -19.37,
-            "change_5d": -11548.3008,
+            "latest_trading_date": "2026-12-14",
+            "close": 46828.9492,
+            "weekly_change_pct": -7.12,
+            "change_5d": -3591.1797,
             "direction_5d": "Down",
             "history_file": "macro/history/BTC.json"
         }
     },
     "fed_and_data_watch": {
-        "week_commencing": "2026-12-07",
-        "week_ending": "2026-12-13",
-        "fed_speakers": [],
-        "fed_speaker_count": 0,
+        "week_commencing": "2026-12-14",
+        "week_ending": "2026-12-20",
+        "fed_speakers": [
+            {
+                "speaker_hint": "Cook",
+                "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+                "published_at": "2026-12-11T19:15:00+00:00",
+                "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+                "summary": "Speech At the New York Association for Business Economics, New York, New York",
+                "tone_hint": "neutral_or_unclear_keyword_hint",
+                "r4_note": "Keyword hint only. R4 should verify the actual Fed speaker message."
+            }
+        ],
+        "fed_speaker_count": 1,
         "inflation_data": [],
         "major_data_releases": [],
         "data_release_errors": {

@@ -1,0 +1,35 @@
+{
+  "weekly_regime": "Bearish pressure regime with low liquidity; all three indices remain in Zone 3 Bearish EMA alignment below the 8- and 21-day EMAs entering a compressed Christmas holiday week. Midterm-year December seasonality is historically weak (S&P 500 avg -0.55%, rank 8), and the absence of live BLS macro data due to collector 403 errors leaves the market vulnerable to headline-driven repricing on thin volume.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "-1.4% to -0.3%",
+  "ndx_pct_estimate": "-1.6% to -0.4%",
+  "iwm_pct_estimate": "-1.9% to -0.5%",
+  "top_supporting_reason": "Confluence of bearish EMA stack (price below 8EMA below 21EMA) across SPX, NDX, and IWM combined with weak midterm-year December seasonality and holiday-compressed liquidity favors continued downside bias.",
+  "top_contradiction_cited": "Complete BLS data blackout (CPI, PPI, Employment, Import/Export Prices all 403 Forbidden) creates an information vacuum where an unscheduled macro print or Fed speaker could trigger a sharp short-covering rally.",
+  "invalidation_condition": "SPX closes above 7197.06 (8-day EMA) or NDX closes above 26594.48 (8-day EMA) during the forecast window.",
+  "tone_caveat_language": "Defensive exposure alignment recommended; low-volume holiday tape magnifies gap risk and makes directional conviction fragile absent confirming economic data.",
+  "consensus_bias": "BEARISH",
+  "consensus_read_summary": "All three retrospective legs align on a bearish technical setup and weak seasonal backdrop for the week of Dec 21-25, 2026. Independent research highlights that the local economic calendar capture failed entirely on BLS feeds, meaning high-importance inflation and labor data are missing from the model. The primary divergence is whether oversold conditions produce a holiday relief bounce or whether thin liquidity accelerates breakdown below support.",
+  "point_of_maximum_divergence": "Whether the oversold RSI/EMA distance (SPX -229.25 from 21EMA) generates a mean-reversion bounce into year-end or whether the midterm December seasonal weakness and lack of macro catalysts drive a breakdown toward the 20-day low at 6882.66.",
+  "key_supporting_factors": [
+    "SPX, NDX, and IWM all in Zone 3 Bearish EMA condition with price below both 8EMA and 21EMA",
+    "Midterm-year December historically negative for S&P 500 (-0.55% avg), DJIA (-0.94% avg), NASDAQ (-0.71% avg), and Russell (-0.11% avg)"
+  ],
+  "main_contradiction_risk": "Structural absence of CPI, PPI, and Employment Situation releases due to pipeline 403 errors removes the usual macro anchor, allowing a single unscheduled Fed comment or geopolitical headline to override technicals.",
+  "invalidation_summary": "A weekly close above SPX 7197.06 (8EMA) or IWM 269.14 (8EMA) invalidates the bearish EMA-stack thesis and shifts bias to neutral/range-bound.",
+  "pipeline_omissions_discovered": [
+    "BLS CPI release (403 Forbidden)",
+    "BLS PPI release (403 Forbidden)",
+    "BLS Employment Situation (403 Forbidden)",
+    "BLS Import/Export Prices (403 Forbidden)",
+    "BLS Real Earnings (403 Forbidden)",
+    "Unscheduled Federal Reserve speeches or emergency policy updates",
+    "Flash PMI or global manufacturing inventory revisions",
+    "Year-end tax-loss selling and portfolio window-dressing flows"
+  ],
+  "r7_human_score_question": "Given the total BLS data blackout and compressed holiday week, should the model overweight oversold technical mean-reversion or underweight conviction due to missing macro confirmation?",
+  "r6_slide_bullet_1": "All major indices remain in Zone 3 Bearish EMA alignment entering a thin, holiday-compressed trading week.",
+  "r6_slide_bullet_2": "Midterm-year December seasonality is historically weak across SPX, DJIA, NASDAQ, and Russell, supporting a cautious downside bias.",
+  "r6_slide_bullet_3": "Local macro pipeline failed on all BLS feeds; unscheduled data or Fed headlines are the primary wildcard that could force a rapid reversal.",
+  "_fallback_warning": "Claude connection dropped. Swapped automatically with openrouter/free."
+}

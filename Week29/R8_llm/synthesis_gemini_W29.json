@@ -1,0 +1,28 @@
+{
+  "weekly_regime": "Zone 3 Bearish continuation under holiday-compressed trading conditions, reinforced by negative short-term momentum across major indices (SPX, NDX, IWM) and seasonal December mid-month headwinds.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "-1.5% to +0.5%",
+  "ndx_pct_estimate": "-2.0% to +1.0%",
+  "iwm_pct_estimate": "-2.5% to +0.5%",
+  "top_supporting_reason": "All major indices remain firmly below their 8-day and 21-day exponential moving averages (Zone 3 Bearish condition) alongside broad sectoral weakness heading into Christmas week.",
+  "top_contradiction_cited": "Potential year-end 'Santa Claus Rally' low-liquidity squeeze offsetting prevailing technical downward momentum.",
+  "invalidation_condition": "SPX daily close above 7,197.06 (reclaiming the 8 EMA) or NDX close above 26,594.48.",
+  "tone_caveat_language": "Maintain defensive positioning and reduce aggressive directional bets given holiday-compressed trading weeks and thin liquidity risk.",
+  "consensus_bias": "BEARISH",
+  "consensus_read_summary": "Technical telemetry across SPX, NDX, and IWM shows entrenched Zone 3 Bearish structures with price action tracking well below short-term EMAs. Independent research confirms a seasonally quiet macro calendar for the Christmas week, leaving indices vulnerable to institutional year-end repositioning and low-liquidity volatility.",
+  "point_of_maximum_divergence": "Disagreement between algorithmic trend-following models projecting continued downside pressure from 8/21 EMA positioning versus contrarian sentiment models anticipating a low-volume holiday relief bounce.",
+  "key_supporting_factors": [
+    "SPX last close at 7066.17 is 130.89 points below its 8 EMA and sitting in Zone 3 Bearish condition.",
+    "Broad-based weekly losses across cyclical sectors (XLE -6.50%, XLU -5.85%, XLB -5.19%) signal defensive capital rotation."
+  ],
+  "main_contradiction_risk": "Unpredicted low-volume liquidity spikes driving exaggerated price swings or abrupt reversal squeeze typical of pre-holiday weeks.",
+  "invalidation_summary": "A sustained close above the 8-day EMA on benchmark indices accompanied by expanding volume would completely invalidate the bearish continuation outlook.",
+  "pipeline_omissions_discovered": [
+    "BLS RSS feeds and economic release endpoints returned persistent 403 Forbidden errors, blinding automated collectors to live federal data releases.",
+    "Unscheduled central bank commentary or global inventory updates missed by automated scraping pipelines."
+  ],
+  "r7_human_score_question": "Given that standard economic data feeds (BLS) encountered 403 errors and the trading week is compressed by Christmas holidays, should risk parameters be tightened to account for potential uncaptured liquidity shocks?",
+  "r6_slide_bullet_1": "Major US indices (SPX, NDX, IWM) closed the prior week deeply entrenched in Zone 3 Bearish formations below key 8 and 21 EMAs.",
+  "r6_slide_bullet_2": "Sector performance highlights broad defensive flight, led by deep weekly drawdowns in Energy (-6.50%) and Utilities (-5.85%).",
+  "r6_slide_bullet_3": "Holiday-compressed trading week with Christmas Day market closure creates thin liquidity conditions, elevating the risk of erratic end-of-year price action."
+}

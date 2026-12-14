@@ -1,0 +1,27 @@
+{
+  "weekly_regime": "The market is expected to remain in a bearish regime as technical indicators show significant downward momentum across major indices, compounded by the upcoming holiday season which typically sees reduced trading volumes and increased volatility.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "-2% to -4%",
+  "ndx_pct_estimate": "-1.5% to -3%",
+  "iwm_pct_estimate": "-3% to -5%",
+  "top_supporting_reason": "Technical indicators across all major indices are firmly in bearish territory, with significant distances from key EMA levels.",
+  "top_contradiction_cited": "The upcoming Federal Reserve speech could introduce unexpected volatility if new monetary policy signals are communicated.",
+  "invalid_condition": "SPX closing above 7197.06, NDX above 26594.48, or IWM above 269.14 would invalidate the bearish outlook.",
+  "tone_caveat_language": "Caution is advised due to potential market reactions to Fed communications and holiday trading dynamics.",
+  "consensus_bias": "BEARISH",
+  "consensus_read_summary": "The consensus aligns with a bearish outlook based on technical indicators and seasonal trends, although the potential for volatility exists due to the scheduled Fed speech and holiday market behavior.",
+  "point_of_maximum_divergence": "The divergence lies in the potential impact of the Fed's communication, which could either reinforce bearish sentiment or trigger a short-term rally.",
+  "key_supporting_factors": [
+    "Technical indicators show bearish momentum across SPX, NDX, and IWM.",
+    "The upcoming Fed speech may introduce volatility that could disrupt current bearish trends."
+  ],
+  "main_contradiction_risk": "The risk of a sudden bullish reversal if the Fed signals a more dovish stance than expected.",
+  "invalid_summary": "A close above the EMA levels would indicate a shift in market sentiment and invalidate the current bearish outlook.",
+  "pipeline_omissions_discovered": [
+    "Missing updates on inflation data releases and employment situation reports that could significantly impact market sentiment."
+  ],
+  "r7_human_score_question": "How might the Fed's upcoming speech alter the current bearish sentiment in light of technical indicators?",
+  "r6_slide_bullet_1": "Bearish momentum confirmed by technical indicators across major indices.",
+  "r6_slide_bullet_2": "Potential volatility from the Fed's speech could disrupt bearish trends.",
+  "r6_slide_bullet_3": "Seasonal trading patterns suggest caution as holiday volumes may amplify market reactions."
+}

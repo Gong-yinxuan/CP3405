@@ -1,147 +1,152 @@
 {
-    "generated_at": "2026-12-07T06:37:53Z",
+    "generated_at": "2026-12-14T12:47:39Z",
     "collector": "Almanac Collector",
     "agent_input_for": "Almanac Agent",
     "data_source": "Yahoo Finance via yfinance + automatic date rules",
     "note": "This collector automates calendar flags and sector ranking. It does not manually interpret seasonal patterns or news.",
     "forecast_window": {
-        "generated_from_date_utc": "2026-12-07",
-        "start": "2026-12-14",
-        "end": "2026-12-18"
+        "generated_from_date_utc": "2026-12-14",
+        "start": "2026-12-21",
+        "end": "2026-12-25"
     },
     "calendar_flags": {
         "month": "December",
         "june_seasonal_weakness_flag": false,
         "midterm_year_flag": true,
         "options_expiry_date": "2026-12-18",
-        "options_expiry_week_flag": true,
-        "market_holiday_in_window_flag": false,
-        "compressed_trading_week_flag": false,
-        "holidays_in_window": []
+        "options_expiry_week_flag": false,
+        "market_holiday_in_window_flag": true,
+        "compressed_trading_week_flag": true,
+        "holidays_in_window": [
+            {
+                "name": "Christmas Day",
+                "date": "2026-12-25"
+            }
+        ]
     },
     "sector_weekly_performance": {
         "XLK": {
             "ticker": "XLK",
             "sector": "Technology",
-            "latest_trading_date": "2026-12-04",
-            "close": 160.81,
-            "weekly_change_pct": 0.41,
+            "latest_trading_date": "2026-12-11",
+            "close": 156.07,
+            "weekly_change_pct": -2.95,
             "history_file": "almanac/sector_history/XLK.json"
         },
         "XLF": {
             "ticker": "XLF",
             "sector": "Financials",
-            "latest_trading_date": "2026-12-04",
-            "close": 56.45,
-            "weekly_change_pct": -1.24,
+            "latest_trading_date": "2026-12-11",
+            "close": 54.31,
+            "weekly_change_pct": -3.79,
             "history_file": "almanac/sector_history/XLF.json"
         },
         "XLV": {
             "ticker": "XLV",
             "sector": "Healthcare",
-            "latest_trading_date": "2026-12-04",
-            "close": 185.38,
-            "weekly_change_pct": 0.64,
+            "latest_trading_date": "2026-12-11",
+            "close": 179.46,
+            "weekly_change_pct": -3.19,
             "history_file": "almanac/sector_history/XLV.json"
         },
         "XLE": {
             "ticker": "XLE",
             "sector": "Energy",
-            "latest_trading_date": "2026-12-04",
-            "close": 62.91,
-            "weekly_change_pct": 2.01,
+            "latest_trading_date": "2026-12-11",
+            "close": 58.82,
+            "weekly_change_pct": -6.5,
             "history_file": "almanac/sector_history/XLE.json"
         },
         "XLB": {
             "ticker": "XLB",
             "sector": "Materials",
-            "latest_trading_date": "2026-12-04",
-            "close": 52.59,
-            "weekly_change_pct": 0.84,
+            "latest_trading_date": "2026-12-11",
+            "close": 49.86,
+            "weekly_change_pct": -5.19,
             "history_file": "almanac/sector_history/XLB.json"
         },
         "XLI": {
             "ticker": "XLI",
             "sector": "Industrials",
-            "latest_trading_date": "2026-12-04",
-            "close": 170.65,
-            "weekly_change_pct": 3.07,
+            "latest_trading_date": "2026-12-11",
+            "close": 163.53,
+            "weekly_change_pct": -4.17,
             "history_file": "almanac/sector_history/XLI.json"
         },
         "XLY": {
             "ticker": "XLY",
             "sector": "Consumer Discretionary",
-            "latest_trading_date": "2026-12-04",
-            "close": 119.95,
-            "weekly_change_pct": -0.02,
+            "latest_trading_date": "2026-12-11",
+            "close": 115.27,
+            "weekly_change_pct": -3.9,
             "history_file": "almanac/sector_history/XLY.json"
         },
         "XLP": {
             "ticker": "XLP",
             "sector": "Consumer Staples",
-            "latest_trading_date": "2026-12-04",
-            "close": 92.62,
-            "weekly_change_pct": -0.06,
+            "latest_trading_date": "2026-12-11",
+            "close": 89.28,
+            "weekly_change_pct": -3.61,
             "history_file": "almanac/sector_history/XLP.json"
         },
         "XLU": {
             "ticker": "XLU",
             "sector": "Utilities",
-            "latest_trading_date": "2026-12-04",
-            "close": 44.41,
-            "weekly_change_pct": 1.55,
+            "latest_trading_date": "2026-12-11",
+            "close": 41.81,
+            "weekly_change_pct": -5.85,
             "history_file": "almanac/sector_history/XLU.json"
         },
         "XLC": {
             "ticker": "XLC",
             "sector": "Communication Services",
-            "latest_trading_date": "2026-12-04",
-            "close": 108.03,
-            "weekly_change_pct": 0.51,
+            "latest_trading_date": "2026-12-11",
+            "close": 110.98,
+            "weekly_change_pct": 2.73,
             "history_file": "almanac/sector_history/XLC.json"
         },
         "XLRE": {
             "ticker": "XLRE",
             "sector": "Real Estate",
-            "latest_trading_date": "2026-12-04",
-            "close": 44.36,
-            "weekly_change_pct": 0.5,
+            "latest_trading_date": "2026-12-11",
+            "close": 43.57,
+            "weekly_change_pct": -1.78,
             "history_file": "almanac/sector_history/XLRE.json"
         }
     },
     "sector_ranking": {
         "leading_sectors": [
             {
-                "ticker": "XLI",
-                "sector": "Industrials",
-                "weekly_change_pct": 3.07
+                "ticker": "XLC",
+                "sector": "Communication Services",
+                "weekly_change_pct": 2.73
             },
             {
-                "ticker": "XLE",
-                "sector": "Energy",
-                "weekly_change_pct": 2.01
+                "ticker": "XLRE",
+                "sector": "Real Estate",
+                "weekly_change_pct": -1.78
             },
             {
-                "ticker": "XLU",
-                "sector": "Utilities",
-                "weekly_change_pct": 1.55
+                "ticker": "XLK",
+                "sector": "Technology",
+                "weekly_change_pct": -2.95
             }
         ],
         "lagging_sectors": [
             {
-                "ticker": "XLF",
-                "sector": "Financials",
-                "weekly_change_pct": -1.24
+                "ticker": "XLE",
+                "sector": "Energy",
+                "weekly_change_pct": -6.5
             },
             {
-                "ticker": "XLP",
-                "sector": "Consumer Staples",
-                "weekly_change_pct": -0.06
+                "ticker": "XLU",
+                "sector": "Utilities",
+                "weekly_change_pct": -5.85
             },
             {
-                "ticker": "XLY",
-                "sector": "Consumer Discretionary",
-                "weekly_change_pct": -0.02
+                "ticker": "XLB",
+                "sector": "Materials",
+                "weekly_change_pct": -5.19
             }
         ]
     }

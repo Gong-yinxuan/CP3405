@@ -1,0 +1,12 @@
+{
+  "weekly_regime": "Automated recovery substitution active for DeepSeek.",
+  "confidence_score": "Low",
+  "spx_pct_estimate": "N/A",
+  "ndx_pct_estimate": "N/A",
+  "iwm_pct_estimate": "N/A",
+  "top_supporting_reason": "Execution dropped into safe fallback rail. Error: Primary failure: OpenRouter provider cluster error: 402 | Payload: {\"error\":{\"message\":\"This request's maximum cost exceeds your available credits. Add credits, or lower max_tokens or prompt size.\",\"code\":402,\"metadata\":{\"reason\":\"weight_exceeds_budget\",\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fit your remaining balance.\",\"provider_name\":null,\"previous_errors\":[{\"code\":402,\"message\":\"This request requires more credits, or fewer max_tokens. You requested up to 16000 tokens, but can only afford 14301. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account\"}]}},\"user_id\":\"user_3GOL8XGe5eA4m8tb7zuzVZFLMsj\"}. Backup auto-router free space limits exhausted.",
+  "top_contradiction_cited": "Connection interface drop recorded.",
+  "invalidation_condition": "Check active run parameters.",
+  "tone_caveat_language": "N/A",
+  "_fallback_warning": "Generated via error recovery protocol due to termination of primary model DeepSeek."
+}
