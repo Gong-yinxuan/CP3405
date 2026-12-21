@@ -1,0 +1,37 @@
+{
+  "weekly_regime": "Expected neutral-to-mixed regime: SPX/NDX are trading above their 8-EMA while the 8-EMA is below the 21-EMA, indicating a short-term constructive but lagging posture; December seasonality is muted (midterm-year flag true) and sector leadership is concentrated in XLK/XLU/XLC while XLB/XLV/XLP lag. Independent live research confirms the local macro calendar capture is incomplete due to BLS feed failures and unverified Fed commentary, leaving the week vulnerable to surprise macro shocks or sentiment shifts.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "Range: -0.8% to +1.6%",
+  "ndx_pct_estimate": "Range: -0.6% to +2.0%",
+  "iwm_pct_estimate": "Range: -0.5% to +1.2%",
+  "top_supporting_reason": "The dominant trigger is that SPX and NDX are holding above their short-term 8-EMA with the 8-EMA below the 21-EMA, while concentrated sector leadership in XLK/XLU/XLC supports risk-on breadth within a neutral technical posture.",
+  "top_contradiction_cited": "The primary scheduled risk is the unverified Federal Reserve speaker commentary (Bowman) and the missed BLS macro releases (CPI/PPI/Employment/import-export/real earnings and BLS calendar), which could inject volatility and break the neutral trend.",
+  "invalidation_condition": "SPX closing below 6882.66 (or NDX below 24910.48 / IWM below 255.28) would invalidate the consensus.",
+  "tone_caveat_language": "Targets are moderately aligned with a defensive/volatile-risk posture because the complete risk calendar includes unverified Fed speeches and missing macro data, despite concentrated sector leadership.",
+  "consensus_bias": "MIXED",
+  "consensus_read_summary": "The three legs converge on a neutral-to-mixed regime: price is above the 8-EMA but the 8-EMA is below the 21-EMA, December seasonality is muted, and sector leadership is concentrated in XLK/XLU/XLC while XLB/XLV/XLP lag. Independent live research confirms the local macro calendar capture is incomplete because BLS CPI/PPI/Employment/import-export/real earnings feeds failed and Fed speaker tone is unverified. These gaps leave the week vulnerable to surprise macro shocks or sentiment shifts, so the consensus is not a strong trend.",
+  "point_of_maximum_divergence": "Aggressive views may expect a risk-on breakout led by XLK/XLU/XLC and SPX/NDX momentum, while defensive views emphasize the missed BLS releases, midterm December weakness, and unverified Fed speeches, leading to a standoff at the SPX/NDX EMAs and support levels.",
+  "key_supporting_factors": [
+    "SPX/NDX price above 8-EMA with 8-EMA below 21-EMA (neutral/mixed technical posture)",
+    "Concentrated sector leadership: XLK +7.82%, XLU +2.77%, XLC +2.71%; lagging XLB -1.81%, XLV -0.79%, XLP -0.16%",
+    "Midterm-year flag and December seasonality are weak for S&P/Dow/Nasdaq/IWM",
+    "BLS macro feeds failed; CPI/PPI/Employment/import-export/real earnings and BLS calendar missing"
+  ],
+  "main_contradiction_risk": "A surprise macro data release (e.g., hotter CPI/PPI or weak Employment) or unscheduled hawkish Fed commentary could break the neutral technical posture and overwhelm the limited sector leadership.",
+  "invalidation_summary": "SPX closing below 6882.66 (or NDX below 24910.48 / IWM below 255.28) would break the consensus.",
+  "pipeline_omissions_discovered": [
+    "BLS CPI release (RSS endpoint returned 403)",
+    "BLS PPI release (RSS endpoint returned 403)",
+    "BLS Import/Export Prices release (RSS endpoint returned 403)",
+    "BLS Real Earnings release (RSS endpoint returned 403)",
+    "BLS Employment Situation / Employment report (RSS endpoint returned 403)",
+    "BLS calendar ICS (403)",
+    "Unscheduled or unverified Federal Reserve updates beyond Bowman speeches (e.g., FOMC statement, Beige Book, emergency monetary policy announcement)",
+    "Flash PMI data releases"
+  ],
+  "r7_human_score_question": "Given the conflicting signals\u2014neutral technical posture, weak December midterm seasonality, concentrated sector leadership, and missing BLS/Fed data\u2014should the human team weight the live macro data risk or the technical support/resistance structure more heavily for the week?",
+  "r6_slide_bullet_1": "Neutral-to-mixed regime: SPX/NDX are above 8-EMA but 8-EMA below 21-EMA; December seasonality is muted and sector leadership is concentrated in XLK/XLU/XLC.",
+  "r6_slide_bullet_2": "Live research exposes collector gaps: BLS CPI/PPI/Employment/import-export/real earnings feeds failed, so macro surprises are unpriced in the current outlook.",
+  "r6_slide_bullet_3": "Key invalidation: SPX close below 6882.66 (NDX below 24910.48 / IWM below 255.28) would flip the regime to bearish.",
+  "_fallback_warning": "DeepSeek connection dropped. Swapped automatically with openrouter/free."
+}

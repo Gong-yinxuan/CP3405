@@ -1,15 +1,27 @@
 # R4 Macro Agent — Fed + Data Watch
 
-**Week commencing:** 2026-12-14
-**Week ending:** 2026-12-20
+**Week commencing:** 2026-12-21
+**Week ending:** 2026-12-27
 
 ## Fed Speakers
 
-- **Speaker hint:** Cook
-  - Title: Cook, Continuous Improvement in Financial Stability Analysis
-  - Published: 2026-12-11T19:15:00+00:00
+- **Speaker hint:** Bowman
+  - Title: Bowman, Opening Remarks
+  - Published: 2026-12-18T16:00:00+00:00
   - Tone hint: neutral_or_unclear_keyword_hint
-  - Source: https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm
+  - Source: https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm
+
+- **Speaker hint:** Bowman
+  - Title: Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy
+  - Published: 2026-12-16T14:00:00+00:00
+  - Tone hint: neutral_or_unclear_keyword_hint
+  - Source: https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm
+
+- **Speaker hint:** Bowman
+  - Title: Bowman, Introductory Remarks
+  - Published: 2026-12-15T12:00:00+00:00
+  - Tone hint: neutral_or_unclear_keyword_hint
+  - Source: https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm
 
 ## CPI / Inflation-Related Releases
 

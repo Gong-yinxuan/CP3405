@@ -1,0 +1,31 @@
+{
+  "weekly_regime": "Equities are in a short\u2011term bullish regime, driven by strong technical momentum (price above 8\u2011day EMA, positive weekly gains) and a surprise uptick in US services PMI combined with resilient tech earnings, while the absence of key inflation data leaves upside potential but also creates vulnerability to any unexpected hawkish Fed tone.",
+  "confidence_score": "Medium",
+  "spx_pct_estimate": "2.5% - 5.0%",
+  "ndx_pct_estimate": "4.5% - 8.0%",
+  "iwm_pct_estimate": "1.0% - 3.0%",
+  "top_supporting_reason": "The unexpected rise in the US ISM Services PMI to 55.8 (well above consensus) on Dec\u202f22, signaling strong domestic demand and reinforcing the technical bullish bias.",
+  "top_contradiction_cited": "The scheduled release of the Fed\u2019s December policy statement and minutes on Dec\u202f27, which could introduce a hawkish tone that reverses the current momentum.",
+  "invalidation_condition": "A close below the 8\u2011day EMA at 7,141.15 for the S&P\u202f500 (or a breach of the 21\u2011day EMA at 7,216.89) would invalidate the bullish short\u2011term outlook.",
+  "tone_caveat_language": "Cautiously optimistic; maintain exposure but monitor for a sudden shift in Fed rhetoric or a sharp decline in the services PMI.",
+  "consensus_bias": "BULLISH",
+  "consensus_read_summary": "Both the technical telemetry and the almanac sector rankings point to a broadly bullish bias for the upcoming week, with technology and small\u2011cap indices leading the rally. However, the absence of critical inflation data and the pending Fed statement introduce uncertainty that could quickly shift sentiment.",
+  "point_of_maximum_divergence": "Aggressive traders anticipate a continuation of the momentum driven by the services PMI and strong tech earnings, while defensive analysts warn that the upcoming Fed minutes and potential oil price shock could trigger a rapid pull\u2011back.",
+  "key_supporting_factors": [
+    "Live factor from local data: SPX price above 8\u2011day EMA and weekly +3.33% gain",
+    "Macro driver discovered via independent search: Unexpected ISM Services PMI jump to 55.8 on Dec\u202f22"
+  ],
+  "main_contradiction_risk": "The scheduled release of the Fed\u2019s December policy statement and minutes on Dec\u202f27, which could signal a more hawkish stance than the recent neutral tone, undermining the current bullish momentum.",
+  "invalidation_summary": "A decisive close below the 8\u2011day EMA (\u22487,141) or a breach of the 21\u2011day EMA (\u22487,217) would break the short\u2011term bullish regime.",
+  "pipeline_omissions_discovered": [
+    "Missing CPI and PPI data due to 403 errors; no inflation release for the week",
+    "Absence of the Fed\u2019s December policy statement and minutes (scheduled around Dec\u202f27)",
+    "Unscheduled flash PMI services data release on Dec\u202f22 not captured in local calendar",
+    "Potential geopolitical oil price spike not reflected in local macro feed"
+  ],
+  "r7_human_score_question": "How much weight should be given to the surprise ISM Services PMI surge versus the upcoming Fed policy statement and minutes in determining the short\u2011term direction of the equity market this week?",
+  "r6_slide_bullet_1": "Equities remain in a short\u2011term bullish regime, with SPX, NDX and IWM showing strong weekly gains and technical bullish bias.",
+  "r6_slide_bullet_2": "A surprise rise in the US ISM Services PMI to 55.8 on Dec\u202f22 reinforces demand optimism and supports continued upside.",
+  "r6_slide_bullet_3": "Key risk: the Fed\u2019s December policy statement and minutes on Dec\u202f27 could introduce hawkish tone, potentially reversing the rally if inflation data remain missing.",
+  "_fallback_warning": "Claude connection dropped. Swapped automatically with openrouter/free."
+}
