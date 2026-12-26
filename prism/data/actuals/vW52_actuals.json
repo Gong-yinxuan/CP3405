@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-26",
+  "SPX": {
+    "close": 7430.93,
+    "weekly_change_pct": 3.3
+  },
+  "NDX": {
+    "close": 28003.51,
+    "weekly_change_pct": 2.2
+  },
+  "IWM": {
+    "close": 268.07,
+    "weekly_change_pct": 1.2
+  },
+  "GOLD": {
+    "close": 3646.7,
+    "weekly_change_pct": -2.4
+  },
+  "WTI": {
+    "close": 80.93,
+    "weekly_change_pct": -0.7
+  },
+  "US10Y": {
+    "close": 0.5,
+    "weekly_change_pct": 0.0
+  },
+  "TLT": {
+    "close": 79.67,
+    "weekly_change_pct": -0.7
+  },
+  "VIX": {
+    "close": 14.82,
+    "weekly_change_pct": -27.3
+  },
+  "BTC": {
+    "close": 49963.24,
+    "weekly_change_pct": 7.7
+  },
+  "XLK": {
+    "close": 167.56,
+    "weekly_change_pct": 1.4
+  },
+  "XLF": {
+    "close": 56.1,
+    "weekly_change_pct": 3.8
+  },
+  "XLV": {
+    "close": 181.48,
+    "weekly_change_pct": 2.5
+  },
+  "XLE": {
+    "close": 62.08,
+    "weekly_change_pct": 6.5
+  },
+  "XLY": {
+    "close": 119.01,
+    "weekly_change_pct": 3.4
+  },
+  "XLP": {
+    "close": 89.01,
+    "weekly_change_pct": 2.1
+  },
+  "XLI": {
+    "close": 169.66,
+    "weekly_change_pct": 4.0
+  },
+  "XLU": {
+    "close": 43.69,
+    "weekly_change_pct": 3.1
+  },
+  "XLB": {
+    "close": 49.73,
+    "weekly_change_pct": 3.5
+  },
+  "XLRE": {
+    "close": 45.17,
+    "weekly_change_pct": 3.2
+  },
+  "XLC": {
+    "close": 118.03,
+    "weekly_change_pct": 6.6
+  }
+}
